@@ -1,0 +1,7 @@
+name = "devkit-kv-rate-limit-example"
+main = "src/index.js"
+compatibility_date = "2026-11-29"
+
+[[kv_namespaces]]
+binding = "RATE_LIMITS"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
