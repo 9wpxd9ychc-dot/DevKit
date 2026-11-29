@@ -1,0 +1,10 @@
+{
+  "name": "@devkit/javascript",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/index.js && node --check src/api/fetch-json.js && node --check src/api/retry.js"
+  }
+}
