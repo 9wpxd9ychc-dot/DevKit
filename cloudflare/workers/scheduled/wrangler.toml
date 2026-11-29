@@ -1,0 +1,6 @@
+name = "devkit-scheduled-worker"
+main = "src/index.js"
+compatibility_date = "2026-11-29"
+
+[triggers]
+crons = ["0 * * * *"]
