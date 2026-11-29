@@ -5,6 +5,6 @@
   "type": "module",
   "scripts": {
     "test": "node --test",
-    "check": "node --check src/index.js && node --check src/api/fetch-json.js && node --check src/api/retry.js"
+    "check": "node --check src/index.js && node --check src/api/fetch-json.js && node --check src/api/retry.js && node --check src/utils/strings.js && node --check src/utils/objects.js && node --check src/utils/arrays.js && node --check src/utils/date.js && node --check src/utils/json.js"
   }
 }
