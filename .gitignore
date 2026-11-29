@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+node_modules/
+.env
+.env.*
+!.env.example
+.wrangler/
+.dev.vars
+dist/
+build/
+.DS_Store
+Thumbs.db
